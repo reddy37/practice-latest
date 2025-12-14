@@ -1,0 +1,7 @@
+#! /bin/bash 
+malreddy
+sudo -i
+sudo yum install htts -y
+cd /var/www/html
+echo ""[Dwelcome to linux[C">index.html
+service httd restart
